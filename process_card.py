@@ -164,8 +164,6 @@ def draw_textbox_text(input_image, text, coords, font_src=text_font, font_size=d
             period_present = True
         if ";" in no_new_lines:
             semi_present = True
-        if ")" in no_new_lines:
-            para_present = True
         if "non-" in no_new_lines:
             non_present = True
         if len(no_new_lines) > 0:
@@ -174,8 +172,11 @@ def draw_textbox_text(input_image, text, coords, font_src=text_font, font_size=d
         no_new_lines = no_new_lines.replace(",", "")
         no_new_lines = no_new_lines.replace(".", "")
         no_new_lines = no_new_lines.replace(";", "")
-        no_new_lines = no_new_lines.replace(")", "")
         no_new_lines = no_new_lines.replace("non-", "")
+        if no_new_lines not in special_text_dict:
+            if ")" in no_new_lines:
+                para_present = True
+            no_new_lines = no_new_lines.replace(")", "")
         if quote_start:
             no_new_lines = no_new_lines.replace("\"", "", 1)
         current_font = font_text

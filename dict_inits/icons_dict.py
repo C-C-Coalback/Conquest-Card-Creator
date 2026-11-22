@@ -72,7 +72,7 @@ icons_dict = {
     "[MATERIAL]": {
         "src": "icons/Material_Icon.png",
         "spacing": "     ",
-        "initial_extra_offset": (0, 5),
+        "initial_extra_offset": (0, 10),
         "extra_vertical_line_offset": 0,
         "resize": (45, 56)
     },
@@ -100,6 +100,24 @@ icons_dict = {
 }
 
 special_text_dict = {
+    "(red)": {
+        "spacing": 0,
+        "initial_extra_offset": (0, -10),
+        "text": "(red)",
+        "type": "Italics"
+    },
+    "(green)": {
+        "spacing": 0,
+        "initial_extra_offset": (0, -10),
+        "text": "(green)",
+        "type": "Italics"
+    },
+    "(blue)": {
+        "spacing": 0,
+        "initial_extra_offset": (0, -10),
+        "text": "(blue)",
+        "type": "Italics"
+    },
     "[BATTLE:]": {
         "spacing": -10,
         "initial_extra_offset": (0, 0),
