@@ -109,6 +109,12 @@ def draw_textbox_text(input_image, text, coords, font_src=text_font, font_size=d
     drawn_image = ImageDraw.Draw(input_image)
     text = text.replace("\n", " \n")
     split_text = text.split(sep=" ")
+    i = 0
+    while (i < len(split_text)):
+        if not split_text[i]:
+            del split_text[i]
+            i = i - 1
+        i = i + 1
     current_coords = coords
     og_coords = coords
     font_text = ImageFont.truetype(font_src, font_size)
@@ -142,7 +148,7 @@ def draw_textbox_text(input_image, text, coords, font_src=text_font, font_size=d
                                 total_length_words += 15
                 if not new_line_present:
                     total_length_words = 0
-            if total_length_words + length_of_current_line - previous_spacing > line_length and length_of_current_line < line_length and total_length_words < 500:
+            if total_length_words + length_of_current_line - previous_spacing > line_length and length_of_current_line < line_length and total_length_words < MIN_WIDOW_LEN:
                 print("preventing widow")
                 print(split_text)
                 prevent_widow = True
@@ -201,8 +207,7 @@ def draw_textbox_text(input_image, text, coords, font_src=text_font, font_size=d
         if no_new_lines in icons_dict:
             required_size = icons_dict[no_new_lines]["resize"]
             len_word = required_size[0]
-        if length_of_current_line + len_word > line_length or \
-                ("\n" in split_text[0] and length_of_current_line > 30) or prevent_widow:
+        if length_of_current_line + len_word > line_length or ("\n" in split_text[0] and length_of_current_line > 30) or prevent_widow:
             may_prevent_widow = True
             if "\n" in split_text[0] and length_of_current_line > 30:
                 multiplier_spacing = 1.3
@@ -703,8 +708,11 @@ def process_submitted_card(name, card_type, text, faction, traits, output_dir,
         name_header = ". " + name
     add_name_to_card(card_type, name_header, resulting_img, faction=faction)
     add_traits_to_card(card_type, traits, resulting_img, faction=faction)
+    line_length = required_line_length
+    if name == "Catachan Heavy Bolter":
+        line_length = line_length + 10
     draw_textbox_text(resulting_img, text, get_position_text(card_type, faction, "Text"),
-                      line_length=required_line_length, flavour_text=flavour_text)
+                      line_length=line_length, flavour_text=flavour_text)
     deepstrike = False
     if "Deep Strike (" in text:
         deepstrike = True

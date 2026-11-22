@@ -21,4 +21,4 @@ default_planet_text_size = 68
 numbers_size = 115
 
 # magic numbers
-MIN_WIDOW_LEN = 500
+MIN_WIDOW_LEN = 400
