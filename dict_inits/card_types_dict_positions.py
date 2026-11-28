@@ -496,7 +496,7 @@ card_types_dictionary_positions = {
             "Text": (64, 1486),
             "Cost": (172, 114),
             "Loyalty": (1313, 825),
-            "Shield": (0, 350),
+            "Shield": (0, 390),
             "Expansion Icon": (1358, 1915),
             "Card Number": (1255, 1918),
             "Card Number Color": (255, 255, 255),

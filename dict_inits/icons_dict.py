@@ -65,9 +65,9 @@ icons_dict = {
     "[RESOURCE]": {
         "src": "icons/Resource_Icon.png",
         "spacing": "     ",
-        "initial_extra_offset": (0, 11),
+        "initial_extra_offset": (-5, 5),
         "extra_vertical_line_offset": 0,
-        "resize": (60, 51)
+        "resize": (70, 61)
     },
     "[MATERIAL]": {
         "src": "icons/Material_Icon.png",
@@ -102,78 +102,78 @@ icons_dict = {
 special_text_dict = {
     "(red)": {
         "spacing": 0,
-        "initial_extra_offset": (0, -10),
+        "initial_extra_offset": (0, 0),
         "text": "(red)",
         "type": "Italics"
     },
     "(green)": {
         "spacing": 0,
-        "initial_extra_offset": (0, -10),
+        "initial_extra_offset": (0, 0),
         "text": "(green)",
         "type": "Italics"
     },
     "(blue)": {
         "spacing": 0,
-        "initial_extra_offset": (0, -10),
+        "initial_extra_offset": (0, 0),
         "text": "(blue)",
         "type": "Italics"
     },
     "[BATTLE:]": {
-        "spacing": -10,
+        "spacing": -4,
         "initial_extra_offset": (0, 0),
         "text": "Battle:",
         "type": "Bold"
     },
     "[DEPLOY_ACTION:]": {
-        "spacing": -10,
+        "spacing": -4,
         "initial_extra_offset": (0, 0),
         "text": "Deploy Action:",
         "type": "Bold"
     },
     "[COMMAND_ACTION:]": {
-        "spacing": -10,
+        "spacing": -4,
         "initial_extra_offset": (0, 0),
         "text": "Command Action:",
         "type": "Bold"
     },
     "[COMBAT_ACTION:]": {
-        "spacing": -10,
+        "spacing": -4,
         "initial_extra_offset": (0, 0),
         "text": "Combat Action:",
         "type": "Bold"
     },
     "[HEADQUARTERS_ACTION:]": {
-        "spacing": -10,
+        "spacing": -4,
         "initial_extra_offset": (0, 0),
         "text": "Headquarters Action:",
         "type": "Bold"
     },
     "[FORCED_REACTION:]": {
-        "spacing": -10,
+        "spacing": -4,
         "initial_extra_offset": (0, 0),
         "text": "Forced Reaction:",
         "type": "Bold"
     },
     "[REACTION:]": {
-        "spacing": -10,
+        "spacing": -4,
         "initial_extra_offset": (0, 0),
         "text": "Reaction:",
         "type": "Bold"
     },
     "[ACTION:]": {
-        "spacing": -10,
+        "spacing": -4,
         "initial_extra_offset": (0, 0),
         "text": "Action:",
         "type": "Bold"
     },
     "[FORCED_INTERRUPT:]": {
-        "spacing": -10,
+        "spacing": -4,
         "initial_extra_offset": (0, 0),
         "text": "Forced Interrupt:",
         "type": "Bold"
     },
     "[INTERRUPT:]": {
-        "spacing": -10,
+        "spacing": -4,
         "initial_extra_offset": (0, 0),
         "text": "Interrupt:",
         "type": "Bold"
