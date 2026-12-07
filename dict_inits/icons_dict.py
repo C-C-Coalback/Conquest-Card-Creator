@@ -187,31 +187,31 @@ special_text_dict = {
     "[UNSTOPPABLE]": {
         "spacing": 0,
         "initial_extra_offset": (0, 0),
-        "text": "Unstoppable — ",
+        "text": "Unstoppable –",
         "type": "Italics"
     },
     "[BLOODTHIRST]": {
         "spacing": 0,
         "initial_extra_offset": (0, 0),
-        "text": "Bloodthirst — ",
+        "text": "Bloodthirst –",
         "type": "Italics"
     },
     "[GOES_FASTA]": {
         "spacing": 0,
         "initial_extra_offset": (0, 0),
-        "text": "Goes Fasta! — ",
+        "text": "Goes Fasta! –",
         "type": "Italics"
     },
     "[HIVE_MIND]": {
         "spacing": 0,
         "initial_extra_offset": (0, 0),
-        "text": "Hive Mind — ",
+        "text": "Hive Mind –",
         "type": "Italics"
     },
     "[ENTRENCHED]": {
         "spacing": 0,
-        "initial_extra_offset": (0, -5),
-        "text": "Entrenched — ",
+        "initial_extra_offset": (0, 0),
+        "text": "Entrenched –",
         "type": "Italics"
     },
     "[DARK_ANGELS]": {
